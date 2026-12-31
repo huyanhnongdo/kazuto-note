@@ -1,10 +1,10 @@
 {
-  "version": "0.0.3",
-  "pub_date": "2026-12-31T06:21:03.307Z",
+  "version": "0.0.4",
+  "pub_date": "2026-12-31T07:02:14.302Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.3/Kazuto-Note-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKYzFtOWkrZDU1ZFdTU2hWTlpEN2oycE9EK0ZqeWYwTG9ua0kwZWord2lmR0dFOWQvRDRVd3haWmJtL0NPVjZjVFg2eHZrRzd5VExqbWgybEFXUzlDdHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MDYzCWZpbGU6S2F6dXRvIE5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMC4zCjFVUVRHTUQ1M2R5KzBzazJtVHVJZEFDRUhqWjJOSGN3d1VrWW5jZnVzR0Q5c0RNMVJzSFY4U0xoaStkQ1V6aFBqaUhvelpDUmduL2NHNG5rR0M5UERBPT0K"
+      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.4/Kazuto-Note-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKYzJ6M25wY1RFYmdXVnhrL09kdEdKeWNHakkwb0VDRituRk94OWRwNmNhS2ZTeFltUDdjNmRnQmpXbDlWaEtZU09pNUZybnB3NmFzUExHQUdUUXp6T3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAwNTM0CWZpbGU6S2F6dXRvIE5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMC40CitTQ2ZpWlovZlVuamFmSkUrVmRNbk8wQkZnc1VEN1JoczVwaS9sazR6cE9qcXBLU2xmZHFDK2tySFAwaDViMU5seUhVK2dBL2Vjd3Ewei9BRUZTNkFBPT0K"
     }
   }
 }
