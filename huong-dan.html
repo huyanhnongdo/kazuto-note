@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn sử dụng Kazuto Note</title>
+<meta name="description" content="Cài đặt, tạo sổ, chèn hình, trình chiếu, đăng nhập KazutoLab, đồng bộ, phím tắt và câu hỏi thường gặp.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#faf7f2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hướng dẫn sử dụng Kazuto Note">
+<meta property="og:description" content="Cài đặt, tạo sổ, chèn hình, trình chiếu, đăng nhập KazutoLab, đồng bộ, phím tắt và câu hỏi thường gặp.">
+<meta property="og:image" content="https://note.kazutolab.tech/img/chia-se.jpg">
+<meta property="og:url" content="https://note.kazutolab.tech/huong-dan.html">
+<link rel="preload" href="font/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/plus-jakarta-sans-vietnamese-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kieu.css">
+</head>
+<body>
+<a class="vao" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau"><div class="trong">
+<a href="./" aria-label="Kazuto Note, về trang chính"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233 56" fill="none" aria-hidden="true"><path d="M18.3 43.2L29.5 45.68L13.42 54.75L16.05 45.16Z" fill="rgb(138, 26, 26)"></path><path d="M2.52 20.13L16.76 37.79L17.87 30.42ZM44.31 1.05L19.88 24.47L17.26 42.43L32.7 31.33ZM59.45 18.61L49.56 15.48L47.44 17.1L40.88 27.39L34.82 31.84L43.2 37.89L50.97 18.81L51.07 20.33ZM18.07 43.54L56.02 51.32L44.92 40.82L33.71 32.44Z" fill="rgb(187, 37, 37)"></path><circle cx="59.99" cy="10.85" r="4.66" fill="rgb(245, 165, 36)"></circle><g fill-rule="evenodd"><path d="M63.39 20.83L63.39 42.94L69.64 42.94L69.75 34.86L76.71 42.94L84.48 42.94C81.5 39.13 78.09 35.65 74.99 31.94L85.39 20.83L77.72 20.83L71.16 27.6C69.75 29.16 68.32 30.8 66.72 32.14L66.62 30.93C67.76 29.79 68.66 28.46 69.64 27.19L69.64 20.73L63.39 20.83Z" fill="rgb(15, 23, 42)"></path><path d="M94.27 41.63L94.47 41.93L94.47 43.04L99.62 43.04L99.62 26.99L95.69 26.99L94.78 28.5C93.52 27.52 92.17 26.79 90.54 26.79C89.08 26.79 87.81 26.96 86.5 27.67C82.84 29.66 81.46 34.51 82.9 38.3C84.23 41.78 88.12 44.44 91.85 43.11C92.81 42.77 93.5 42.27 94.27 41.63ZM90.84 31.8C92.56 31.8 94.15 33.09 94.27 34.86C94.39 36.52 92.99 38.18 91.35 38.4C89.53 38.63 87.79 37.17 87.61 35.37C87.43 33.51 89 31.8 90.84 31.8Z" fill="rgb(15, 23, 42)"></path><path d="M101.64 26.99L101.64 31.43L107.5 31.53L101.34 40.21L101.34 42.94L115.67 43.04L115.67 38.4L110.62 38.5C109.92 38.57 109.3 38.61 108.61 38.5L115.67 28.2L115.57 26.99L101.64 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M116.68 26.99L116.68 29.61C116.5 31.43 116.5 33.36 116.68 35.17L116.69 37.79C116.79 38.76 117.21 39.89 117.72 40.72C118.94 42.69 121 43.24 123.14 43.45C126.09 43.74 129.5 42.75 130.94 39.91C131.78 38.24 131.72 36.29 131.72 34.46C131.72 31.97 131.75 29.46 131.62 26.99L126.67 26.99L126.67 33.75C126.67 34.86 126.9 36.27 126.4 37.29C126.13 37.81 125.69 38.14 125.26 38.5L123.04 38.5L122.06 37.59C121.4 36.6 121.76 35.23 121.73 34.16C121.68 32.68 121.63 31.15 121.63 29.61C121.63 28.71 121.77 27.89 121.63 26.99L116.68 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(15, 23, 42)"></path><path d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(15, 23, 42)"></path></g><g fill-rule="evenodd"><path d="M163.8 43.04V20.83H169.3L177.2 33.6V20.83H182.6V43.04H177.15L169.2 30.15V43.04Z" fill="rgb(187, 37, 37)"></path><path transform="translate(40.1 0)" d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(187, 37, 37)"></path><path transform="translate(69.2 0)" d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(187, 37, 37)"></path><path d="M230.4 36.65C230.65 35.85 230.72 34.9 230.62 33.8C230.18 29.45 226.75 26.69 222.45 26.69C217.75 26.69 214.1 30.35 214.1 35.06C214.1 39.88 217.62 43.44 222.75 43.44C225.7 43.44 228.15 42.3 229.85 40.35L226.75 37.6C225.65 38.48 224.35 38.95 222.85 38.95C220.8 38.95 219.45 37.98 219.15 36.65ZM219.22 33.3C219.62 31.9 220.88 31.05 222.45 31.05C224.1 31.05 225.3 31.95 225.62 33.3Z" fill="rgb(187, 37, 37)"></path></g></svg></a>
+<nav aria-label="Các trang"><a class="an" href="./#tinh-nang">Tính năng</a><a href="./#to-chuc">Cho tổ chức</a><a href="huong-dan.html" aria-current="page">Hướng dẫn</a></nav>
+</div></header>
+<main id="noi-dung">
+<div class="ten"><div class="trong"><h1>Hướng dẫn sử dụng</h1></div></div>
+<div class="trong sach">
+<nav aria-label="Mục lục"><a href="#huong-dan">Bắt đầu sử dụng</a><a href="#key">Đăng nhập KazutoLab</a><a href="#phim">Phím tắt</a><a href="#hoi-dap">Câu hỏi thường gặp</a></nav>
+<div>
+<section id="huong-dan"><h2>Bắt đầu sử dụng</h2>
+<ol class="viec">
+<li id="cai"><h3>Cài đặt</h3><div><p><b>Trên Mac:</b> mở tệp .dmg vừa tải, kéo Kazuto Note vào thư mục Ứng dụng.</p><p>Trong lần mở đầu tiên, macOS có thể chặn do ứng dụng chưa được Apple xác nhận. Vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b>, cuộn xuống và chọn <b>Vẫn mở</b>.</p><p><b>Trên Windows:</b> mở tệp .exe vừa tải và làm theo hướng dẫn. Nếu Windows hiện cảnh báo do ứng dụng chưa được Microsoft xác nhận, chọn <b>More info</b>, sau đó chọn <b>Run anyway</b>.</p></div></li>
+<li><h3>Tạo sổ và viết</h3><div><p>Chọn <b>Sổ mới</b> hoặc nhấn <kbd>⌘ N</kbd>, đặt tên sổ. Màu mực, dạ quang và cỡ nét nằm trên thanh công cụ.</p><p>Chọn <b>Kiểu giấy</b> để đổi mẫu giấy. Nút bên cạnh dùng để chuyển sang bảng phấn.</p></div></li>
+<li><h3>Chèn hình và công thức</h3><div><p>Chọn <b>Chèn</b>, tìm công cụ theo môn học hoặc theo tên. Thiết lập nội dung, sau đó chọn <b>Chèn vào trang</b>.</p><p>Chạm đúp vào hình trên trang để chỉnh sửa.</p><img src="img/chen.webp" alt="Bảng Chèn với các môn ở bên trái và ô tìm công cụ ở trên" loading="lazy" width="1500" height="1157"></div></li>
+<li id="key"><h3>Đăng nhập KazutoLab</h3><div><p>Chỉ cần khi mở đề, câu sai, bài học KazutoLab hoặc đồng bộ sổ qua KazutoLab.</p><p>Trong thư viện, chọn <b>KazutoLab</b>, sau đó chọn <b>Đăng nhập KazutoLab</b>. Trình duyệt mở trang KazutoLab, chọn <b>Cho phép</b> rồi quay lại ứng dụng.</p><p>Mỗi tài khoản dùng cùng lúc trên tối đa 2 máy.</p><p>Chưa có tài khoản: liên hệ KazutoLab qua <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a>, email <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> hoặc <a href="https://www.facebook.com/huyanhnongdo">Facebook</a>.</p></div></li>
+<li><h3>Mở đề và bài học KazutoLab</h3><div><p>Trong thư viện, chọn <b>KazutoLab</b>, sau đó chọn <b>Đề thi</b>, <b>Câu sai</b> hoặc <b>Bài học</b>. Nội dung được chia theo môn, theo bộ đề hoặc chương. Chọn một mục để tạo sổ mới từ nội dung đó.</p><p>Đề thi và câu sai không kèm đáp án. Mỗi lần mở, mục Câu sai lấy tối đa 30 câu, ưu tiên câu đến hạn ôn.</p></div></li>
+<li><h3>Trình chiếu</h3><div><p>Nhấn <kbd>⇧ ⌘ P</kbd> để trình chiếu toàn màn hình. Chọn <b>Kết thúc</b> để thoát.</p></div></li>
+<li><h3>Xuất và sao lưu</h3><div><p>Chọn <b>Xuất file</b> hoặc nhấn <kbd>⌘ E</kbd> để xuất PDF, PNG. Tệp được lưu trong thư mục Tải về.</p><p>Để sao lưu, sao chép thư mục Kazuto Note sang USB hoặc ổ đĩa khác.</p></div></li>
+<li><h3>Đồng bộ sổ</h3><div><p>Vào <b>Cài đặt → Đồng bộ</b>, chọn <b>Bật đồng bộ KazutoLab</b> trên từng máy. Mỗi tệp tối đa 90 MB.</p><p>Sổ được lưu trên máy chủ KazutoLab, người quản trị máy chủ có thể mở được. Khi tắt đồng bộ, có thể xóa toàn bộ bản trên máy chủ; sổ trên máy được giữ nguyên.</p></div></li>
+</ol>
+</section>
+<section id="phim"><h2>Phím tắt</h2>
+<table><tbody>
+<tr><td>Giữ yên bút cuối nét</td><td>Chuyển nét vẽ thành đường thẳng hoặc hình</td></tr>
+<tr><td>Giữ <kbd>Shift</kbd> khi viết</td><td>Kẻ thẳng theo góc 0°, 45°, 90°</td></tr>
+<tr><td>Giữ <kbd>Space</kbd> rồi kéo</td><td>Kéo trang</td></tr>
+<tr><td><kbd>⌘</kbd> + lăn chuột</td><td>Phóng to, thu nhỏ (trackpad: chụm hai ngón)</td></tr>
+<tr><td><kbd>⌘ Z</kbd> và <kbd>⇧ ⌘ Z</kbd></td><td>Hoàn tác, làm lại</td></tr>
+<tr><td><kbd>⌘ K</kbd></td><td>Tìm lệnh và công cụ</td></tr>
+<tr><td>Chạm đúp vào hình, chữ</td><td>Chỉnh sửa</td></tr>
+</tbody></table>
+<p style="margin-top:20px">Trên Windows, dùng phím <kbd>Ctrl</kbd> thay cho <kbd>⌘</kbd>.</p>
+<p style="margin-top:8px">Tùy chỉnh phím tắt trong <b>Cài đặt → Phím tắt</b>.</p>
+</section>
+<section id="hoi-dap"><h2>Câu hỏi thường gặp</h2>
+<div style="margin-top:24px">
+<details><summary>Có bắt buộc đăng nhập không?</summary><p>Không. Tài khoản KazutoLab chỉ cần khi mở đề, câu sai, bài học hoặc đồng bộ qua KazutoLab. Đăng xuất không ảnh hưởng tới sổ trên máy.</p></details>
+<details><summary>Chuyển sang máy khác như thế nào?</summary><p>Sao chép thư mục Kazuto Note sang máy mới, hoặc bật đồng bộ trên cả hai máy. Nếu tài khoản KazutoLab đã dùng đủ 2 máy, đăng xuất ở máy cũ trước.</p></details>
+<details><summary>Có sử dụng được khi không có mạng không?</summary><p>Có. Kết nối mạng chỉ cần khi đăng nhập, kiểm tra bản mới, mở nội dung KazutoLab, mở trang web, phát trực tiếp và đồng bộ sổ.</p></details>
+<details><summary>Cập nhật phiên bản mới như thế nào?</summary><p>Từ phiên bản 0.0.2, ứng dụng thông báo khi có bản mới. Chọn <b>Cập nhật</b> để cài đặt, sổ được giữ nguyên. Người dùng phiên bản 0.0.1 cần tải lại bộ cài từ trang này.</p></details>
+<details><summary>Có bắt buộc dùng bút cảm ứng không?</summary><p>Không. Ứng dụng dùng được với chuột và trackpad. Nên dùng bút hoặc bảng vẽ nếu viết nhiều.</p></details>
+<details><summary>Có phiên bản cho Windows và iPad không?</summary><p>Đã có phiên bản cho Windows 10 và 11 bản 64-bit, đang trong giai đoạn thử nghiệm. Nên sao lưu sổ thường xuyên khi sử dụng. Hiện chưa có phiên bản cho iPad và điện thoại.</p></details>
+</div></section>
+</div>
+</div>
+</main>
+<footer><div class="trong"><span>© 2026 KazutoLab</span><span>Liên hệ: <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a> <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> <a href="https://www.facebook.com/huyanhnongdo">Facebook</a></span><span><a href="./">Trang chính</a> <a href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-mac.dmg">Tải bản cho Mac</a> <a href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-windows.exe">Tải bản cho Windows</a></span></div></footer>
+</body>
+</html>

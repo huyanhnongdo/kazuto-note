@@ -3,261 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kazuto Note – Ứng dụng sổ viết tay cho giáo viên và học sinh</title>
-<meta name="description" content="Kazuto Note là ứng dụng sổ viết tay trên máy Mac dành cho giáo viên và học sinh, có công cụ vẽ hình, công thức và thí nghiệm cho Toán, Vật lí, Hóa học, Sinh học, Tiếng Anh.">
+<title>Kazuto Note – Sổ viết tay cho người ôn thi</title>
+<meta name="description" content="Đề thi, câu sai và bài học KazutoLab mở thành sổ để viết trực tiếp trên máy Mac và Windows. Có công cụ cho Toán, Vật lí, Hóa học, Sinh học và Tiếng Anh.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#faf7f2">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Kazuto Note – Sổ viết tay cho giáo viên và học sinh">
-<meta property="og:description" content="Ghi chép, soạn bài và giảng bài trên máy Mac.">
+<meta property="og:title" content="Kazuto Note – Sổ viết tay cho người ôn thi">
+<meta property="og:description" content="Đề thi, câu sai và bài học KazutoLab mở thành sổ để viết trực tiếp trên máy Mac và Windows. Có công cụ cho Toán, Vật lí, Hóa học, Sinh học và Tiếng Anh.">
 <meta property="og:image" content="https://note.kazutolab.tech/img/chia-se.jpg">
 <meta property="og:url" content="https://note.kazutolab.tech/">
-<style>
-@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(font/inter-vietnamese-500-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(font/inter-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
-@font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url(font/inter-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url(font/inter-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
-@font-face{font-family:'Jakarta';font-weight:800;font-display:swap;src:url(font/plus-jakarta-sans-vietnamese-800-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Jakarta';font-weight:800;font-display:swap;src:url(font/plus-jakarta-sans-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
-@font-face{font-family:'Viet Tay';font-weight:400;font-display:swap;src:url(font/patrick-hand-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-@font-face{font-family:'Viet Tay';font-weight:400;font-display:swap;src:url(font/patrick-hand-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
-:root{color-scheme:light;--giay:#fefefb;--ke:#d9e3f0;--le:#df7f7f;--muc:#1a2033;--nhat:#525d73;--do:#a3262b;--do-dam:#7f1b20;--xanh:#1f3f8f;--vang:#ffe45c;--cot:112px;--dong:32px}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font:500 17px/var(--dong) Inter,system-ui,sans-serif;color:var(--muc);background:linear-gradient(var(--le),var(--le)) calc(var(--cot) - 1px) 0/1px 100% no-repeat var(--giay);-webkit-font-smoothing:antialiased}
-a{color:var(--do);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--xanh);outline-offset:3px;border-radius:4px}
-h1,h2,h3{font-family:Jakarta,Inter,sans-serif;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,44px);line-height:1.16}
-h3{font-size:21px;line-height:1.35;letter-spacing:-.01em}
-img{display:block;max-width:100%;height:auto}
-.trong{margin-left:var(--cot);padding:0 clamp(20px,4vw,56px);max-width:1240px}
-.tay{font-family:'Viet Tay',cursive;font-weight:400;letter-spacing:0}
-.nut{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:12px;font-weight:700;text-decoration:none;line-height:1.2}
-.nut.chinh{background:var(--do);color:#fff}.nut.chinh:hover{background:var(--do-dam)}
-.nut.phu{color:var(--muc);background:var(--giay);box-shadow:inset 0 0 0 1.5px #b9c3d3}.nut.phu:hover{box-shadow:inset 0 0 0 1.5px var(--muc)}
-
-.dau{position:sticky;top:0;z-index:20;background:rgb(254 254 251/.94);border-bottom:1px solid var(--ke)}
-.dau>div{display:flex;align-items:center;gap:28px;height:68px;padding:0 clamp(16px,3vw,32px)}
-.dau svg{height:38px;width:auto;display:block}
-.dau nav{display:flex;gap:26px;margin-left:auto;align-items:center}
-.dau nav a{color:var(--muc);text-decoration:none;font-size:15px}.dau nav a:hover{color:var(--do)}
-.dau nav a:last-child{color:var(--do);font-weight:700}
-
-.mo{position:relative;min-height:min(760px,calc(100svh - 68px));background-image:linear-gradient(transparent calc(var(--dong) - 1px),var(--ke) calc(var(--dong) - 1px));background-size:100% var(--dong);overflow:hidden}
-.mo canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
-.mo .trong{position:relative;pointer-events:none;padding-top:calc(var(--dong)*3);padding-bottom:calc(var(--dong)*4)}
-.mo h1{font-size:clamp(38px,5.8vw,68px);line-height:calc(var(--dong)*2.25);max-width:11.5em}
-.mo p{max-width:33em;margin-top:var(--dong);font-size:18px;color:var(--nhat)}
-.mo .hang{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--dong)}
-.mo a{pointer-events:auto}
-.but{pointer-events:auto;position:absolute;right:clamp(16px,3vw,32px);bottom:24px;display:flex;align-items:center;gap:6px;padding:7px 9px 7px 18px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #cdd6e3,0 8px 22px -10px rgb(26 32 51/.35)}
-.but span{font-size:21px;margin-right:8px;color:var(--xanh)}
-.but button{width:44px;height:44px;border:0;border-radius:11px;background:none;display:grid;place-items:center;cursor:pointer;color:var(--nhat);font:700 14px Inter}
-.but button[data-m]::before{content:'';width:22px;height:22px;border-radius:50%;background:var(--m)}
-.but button:hover{background:#eef2f8}.but button[aria-pressed=true]{background:#e3e9f3;box-shadow:inset 0 0 0 1.5px var(--muc)}
-
-section{position:relative;padding:112px 0 0}
-.gioi{max-width:40em;text-wrap:pretty;margin-top:18px;color:var(--nhat);font-size:18px}
-.dan{position:relative;margin-top:44px}
-.dan img{border-radius:10px;box-shadow:0 0 0 1px #d7dce5,0 26px 50px -30px rgb(26 32 51/.55)}
-.dan::before,.dan::after{content:'';position:absolute;z-index:1;top:-13px;width:104px;height:28px;background:rgb(255 228 92/.62)}
-.dan::before{left:-26px;rotate:-34deg}.dan::after{right:-26px;rotate:34deg}
-.y{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px 40px;margin-top:44px}
-.y p{color:var(--nhat);font-size:16px;line-height:27px;margin-top:6px}
-
-.tab{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:36px}
-.tab button{border:0;background:none;padding:8px 2px;min-height:44px;font:700 18px Inter;color:var(--nhat);cursor:pointer}
-.tab button:hover{color:var(--muc)}
-.tab button[aria-selected=true]{color:var(--muc);background:linear-gradient(transparent 58%,var(--vang) 58% 88%,transparent 88%)}
-.o{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;align-items:end;margin-top:22px}
-.o[hidden]{display:none}.o .dan{margin-top:22px}.o p{color:var(--nhat);padding-bottom:12px}
-
-.hai{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:48px;align-items:center}
-.tai{margin-top:128px;padding:88px 0;background:linear-gradient(90deg,var(--do-dam) var(--cot),var(--do) var(--cot));color:#fff}
-.tai .trong{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 64px;align-items:center}
-.tai p{color:#fbe3e3;max-width:35em;margin-top:14px}
-.tai .nut{background:#fffef9;color:var(--do-dam);font-size:19px;min-height:62px;padding:0 34px}.tai .nut:hover{background:var(--vang);color:var(--muc)}
-.tai small{display:block;margin-top:12px;font-size:15px;line-height:24px;color:#fbe3e3}
-.tai a{color:#fff}.tai :focus-visible{outline-color:#fff}
-
-.buoc{list-style:none;padding:0;counter-reset:b;margin-top:28px}
-.buoc>li{counter-increment:b;position:relative;padding:32px 0;border-bottom:1px solid var(--ke);display:grid;grid-template-columns:230px minmax(0,1fr);gap:8px 40px}
-.buoc>li::before{content:counter(b);position:absolute;top:29px;left:calc(-1*(var(--cot)/2 + clamp(20px,4vw,56px)));translate:-50% 0;font:400 34px/1.1 'Viet Tay',cursive;color:var(--do)}
-.buoc p+p,.buoc p+img,.buoc ul{margin-top:12px}
-.buoc ul{padding-left:20px}
-.buoc img{border-radius:10px;box-shadow:0 0 0 1px #d7dce5;margin-top:16px}
-kbd{font:700 14px Inter;padding:3px 8px;border-radius:6px;background:#eef2f8;box-shadow:inset 0 -1.5px 0 #c5cfde;white-space:nowrap}
-.phim{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}
-.phim td{padding:11px 16px 11px 0;border-bottom:1px solid var(--ke);line-height:26px;vertical-align:top}.phim td:first-child{width:230px}
-details{border-bottom:1px solid var(--ke)}
-summary{cursor:pointer;font-weight:700;padding:17px 0;list-style-position:outside}
-summary:hover{color:var(--do)}
-details p{color:var(--nhat);max-width:40em;padding-bottom:20px}
-footer{margin-top:128px;border-top:1px solid var(--ke);padding:36px 0 56px;color:var(--nhat);font-size:15px}
-footer .trong{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
-
-@media(max-width:900px){.o,.hai,.tai .trong{grid-template-columns:minmax(0,1fr)}.o{gap:20px}.buoc>li{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){:root{--cot:34px}body{font-size:16px}section{padding-top:80px}.trong{padding:0 18px}.dau nav{gap:18px}.dau nav a:first-child{display:none}.dau svg{height:32px}.mo h1{line-height:calc(var(--dong)*1.5);font-size:36px}.mo .trong{padding-top:calc(var(--dong)*2);padding-bottom:calc(var(--dong)*9)}.but{left:50px;right:auto;padding-left:14px}.but span{font-size:18px;margin-right:2px}.but button{width:40px}.buoc>li::before{left:-35px;font-size:26px}.dan::before{left:-14px;width:70px}.dan::after{right:-14px;width:70px}.phim td:first-child{width:44%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="preload" href="font/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/plus-jakarta-sans-vietnamese-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="kieu.css">
 </head>
 <body>
-<header class="dau"><div>
-<a href="#dau-trang" aria-label="Kazuto Note, về đầu trang"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233 56" fill="none" aria-hidden="true"><path d="M18.3 43.2L29.5 45.68L13.42 54.75L16.05 45.16Z" fill="rgb(138, 26, 26)"></path><path d="M2.52 20.13L16.76 37.79L17.87 30.42ZM44.31 1.05L19.88 24.47L17.26 42.43L32.7 31.33ZM59.45 18.61L49.56 15.48L47.44 17.1L40.88 27.39L34.82 31.84L43.2 37.89L50.97 18.81L51.07 20.33ZM18.07 43.54L56.02 51.32L44.92 40.82L33.71 32.44Z" fill="rgb(187, 37, 37)"></path><circle cx="59.99" cy="10.85" r="4.66" fill="rgb(245, 165, 36)"></circle><g fill-rule="evenodd"><path d="M63.39 20.83L63.39 42.94L69.64 42.94L69.75 34.86L76.71 42.94L84.48 42.94C81.5 39.13 78.09 35.65 74.99 31.94L85.39 20.83L77.72 20.83L71.16 27.6C69.75 29.16 68.32 30.8 66.72 32.14L66.62 30.93C67.76 29.79 68.66 28.46 69.64 27.19L69.64 20.73L63.39 20.83Z" fill="rgb(15, 23, 42)"></path><path d="M94.27 41.63L94.47 41.93L94.47 43.04L99.62 43.04L99.62 26.99L95.69 26.99L94.78 28.5C93.52 27.52 92.17 26.79 90.54 26.79C89.08 26.79 87.81 26.96 86.5 27.67C82.84 29.66 81.46 34.51 82.9 38.3C84.23 41.78 88.12 44.44 91.85 43.11C92.81 42.77 93.5 42.27 94.27 41.63ZM90.84 31.8C92.56 31.8 94.15 33.09 94.27 34.86C94.39 36.52 92.99 38.18 91.35 38.4C89.53 38.63 87.79 37.17 87.61 35.37C87.43 33.51 89 31.8 90.84 31.8Z" fill="rgb(15, 23, 42)"></path><path d="M101.64 26.99L101.64 31.43L107.5 31.53L101.34 40.21L101.34 42.94L115.67 43.04L115.67 38.4L110.62 38.5C109.92 38.57 109.3 38.61 108.61 38.5L115.67 28.2L115.57 26.99L101.64 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M116.68 26.99L116.68 29.61C116.5 31.43 116.5 33.36 116.68 35.17L116.69 37.79C116.79 38.76 117.21 39.89 117.72 40.72C118.94 42.69 121 43.24 123.14 43.45C126.09 43.74 129.5 42.75 130.94 39.91C131.78 38.24 131.72 36.29 131.72 34.46C131.72 31.97 131.75 29.46 131.62 26.99L126.67 26.99L126.67 33.75C126.67 34.86 126.9 36.27 126.4 37.29C126.13 37.81 125.69 38.14 125.26 38.5L123.04 38.5L122.06 37.59C121.4 36.6 121.76 35.23 121.73 34.16C121.68 32.68 121.63 31.15 121.63 29.61C121.63 28.71 121.77 27.89 121.63 26.99L116.68 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(15, 23, 42)"></path><path d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(15, 23, 42)"></path></g><g fill-rule="evenodd"><path d="M163.8 43.04V20.83H169.3L177.2 33.6V20.83H182.6V43.04H177.15L169.2 30.15V43.04Z" fill="rgb(187, 37, 37)"></path><path transform="translate(40.1 0)" d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(187, 37, 37)"></path><path transform="translate(69.2 0)" d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(187, 37, 37)"></path><path d="M230.4 36.65C230.65 35.85 230.72 34.9 230.62 33.8C230.18 29.45 226.75 26.69 222.45 26.69C217.75 26.69 214.1 30.35 214.1 35.06C214.1 39.88 217.62 43.44 222.75 43.44C225.7 43.44 228.15 42.3 229.85 40.35L226.75 37.6C225.65 38.48 224.35 38.95 222.85 38.95C220.8 38.95 219.45 37.98 219.15 36.65ZM219.22 33.3C219.62 31.9 220.88 31.05 222.45 31.05C224.1 31.05 225.3 31.95 225.62 33.3Z" fill="rgb(187, 37, 37)"></path></g></svg></a>
-<nav aria-label="Các phần"><a href="#tinh-nang">Tính năng</a><a href="#huong-dan">Hướng dẫn</a><a href="#tai">Tải về</a></nav>
+<a class="vao" href="#noi-dung">Tới nội dung chính</a>
+<header class="dau"><div class="trong">
+<a href="#noi-dung" aria-label="Kazuto Note, về đầu trang"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233 56" fill="none" aria-hidden="true"><path d="M18.3 43.2L29.5 45.68L13.42 54.75L16.05 45.16Z" fill="rgb(138, 26, 26)"></path><path d="M2.52 20.13L16.76 37.79L17.87 30.42ZM44.31 1.05L19.88 24.47L17.26 42.43L32.7 31.33ZM59.45 18.61L49.56 15.48L47.44 17.1L40.88 27.39L34.82 31.84L43.2 37.89L50.97 18.81L51.07 20.33ZM18.07 43.54L56.02 51.32L44.92 40.82L33.71 32.44Z" fill="rgb(187, 37, 37)"></path><circle cx="59.99" cy="10.85" r="4.66" fill="rgb(245, 165, 36)"></circle><g fill-rule="evenodd"><path d="M63.39 20.83L63.39 42.94L69.64 42.94L69.75 34.86L76.71 42.94L84.48 42.94C81.5 39.13 78.09 35.65 74.99 31.94L85.39 20.83L77.72 20.83L71.16 27.6C69.75 29.16 68.32 30.8 66.72 32.14L66.62 30.93C67.76 29.79 68.66 28.46 69.64 27.19L69.64 20.73L63.39 20.83Z" fill="rgb(15, 23, 42)"></path><path d="M94.27 41.63L94.47 41.93L94.47 43.04L99.62 43.04L99.62 26.99L95.69 26.99L94.78 28.5C93.52 27.52 92.17 26.79 90.54 26.79C89.08 26.79 87.81 26.96 86.5 27.67C82.84 29.66 81.46 34.51 82.9 38.3C84.23 41.78 88.12 44.44 91.85 43.11C92.81 42.77 93.5 42.27 94.27 41.63ZM90.84 31.8C92.56 31.8 94.15 33.09 94.27 34.86C94.39 36.52 92.99 38.18 91.35 38.4C89.53 38.63 87.79 37.17 87.61 35.37C87.43 33.51 89 31.8 90.84 31.8Z" fill="rgb(15, 23, 42)"></path><path d="M101.64 26.99L101.64 31.43L107.5 31.53L101.34 40.21L101.34 42.94L115.67 43.04L115.67 38.4L110.62 38.5C109.92 38.57 109.3 38.61 108.61 38.5L115.67 28.2L115.57 26.99L101.64 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M116.68 26.99L116.68 29.61C116.5 31.43 116.5 33.36 116.68 35.17L116.69 37.79C116.79 38.76 117.21 39.89 117.72 40.72C118.94 42.69 121 43.24 123.14 43.45C126.09 43.74 129.5 42.75 130.94 39.91C131.78 38.24 131.72 36.29 131.72 34.46C131.72 31.97 131.75 29.46 131.62 26.99L126.67 26.99L126.67 33.75C126.67 34.86 126.9 36.27 126.4 37.29C126.13 37.81 125.69 38.14 125.26 38.5L123.04 38.5L122.06 37.59C121.4 36.6 121.76 35.23 121.73 34.16C121.68 32.68 121.63 31.15 121.63 29.61C121.63 28.71 121.77 27.89 121.63 26.99L116.68 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(15, 23, 42)"></path><path d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(15, 23, 42)"></path></g><g fill-rule="evenodd"><path d="M163.8 43.04V20.83H169.3L177.2 33.6V20.83H182.6V43.04H177.15L169.2 30.15V43.04Z" fill="rgb(187, 37, 37)"></path><path transform="translate(40.1 0)" d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(187, 37, 37)"></path><path transform="translate(69.2 0)" d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(187, 37, 37)"></path><path d="M230.4 36.65C230.65 35.85 230.72 34.9 230.62 33.8C230.18 29.45 226.75 26.69 222.45 26.69C217.75 26.69 214.1 30.35 214.1 35.06C214.1 39.88 217.62 43.44 222.75 43.44C225.7 43.44 228.15 42.3 229.85 40.35L226.75 37.6C225.65 38.48 224.35 38.95 222.85 38.95C220.8 38.95 219.45 37.98 219.15 36.65ZM219.22 33.3C219.62 31.9 220.88 31.05 222.45 31.05C224.1 31.05 225.3 31.95 225.62 33.3Z" fill="rgb(187, 37, 37)"></path></g></svg></a>
+<nav aria-label="Các phần"><a class="an" href="#tinh-nang">Tính năng</a><a href="#to-chuc">Cho tổ chức</a><a href="huong-dan.html">Hướng dẫn</a></nav>
 </div></header>
-<main>
-<div class="mo" id="dau-trang">
-<canvas aria-hidden="true"></canvas>
+<main id="noi-dung">
+<div class="mo">
+<svg viewBox="0 0 1440 820" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" data-to></svg>
 <div class="trong">
-<h1>Sổ viết tay cho giáo viên và học sinh</h1>
-<p>Ghi chép, soạn bài và giảng bài trên máy Mac. Có sẵn công cụ vẽ hình, công thức và thí nghiệm cho Toán, Vật lí, Hóa học, Sinh học và Tiếng Anh.</p>
-<div class="hang"><a class="nut chinh" href="#tai">Tải bản cho Mac</a><a class="nut phu" href="#huong-dan">Xem hướng dẫn</a></div>
+<div>
+<h1>Sổ viết tay cho người ôn thi</h1>
+<p>Đề thi, câu sai và bài học KazutoLab mở thành sổ để viết trực tiếp trên máy tính.</p>
+<div class="hang"><a class="nut" href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-mac.dmg">Tải bản cho Mac</a><a class="nut phu" href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-windows.exe">Tải bản cho Windows</a><small>Phiên bản 0.0.5 (7,8 MB)<br>Máy Mac dùng chip Apple, hoặc Windows 10 và 11 bản 64-bit</small></div>
 </div>
-<div class="but" role="toolbar" aria-label="Bút viết thử">
-<span class="tay">Viết thử</span>
-<button type="button" data-m="muc" style="--m:#1a2033" aria-label="Bút mực đen" aria-pressed="true"></button>
-<button type="button" data-m="do" style="--m:#cf2f36" aria-label="Bút đỏ" aria-pressed="false"></button>
-<button type="button" data-m="quang" style="--m:#ffdf3d" aria-label="Bút dạ quang" aria-pressed="false"></button>
-<button type="button" data-xoa aria-label="Xóa nét đã viết">Xóa</button>
+<figure class="to"><img src="img/de.webp" alt="ĐỀ 01 - MINH HỌA TSA 2026 của KazutoLab mở trong Kazuto Note, câu 1 được đánh dấu bằng bút đỏ và bút dạ quang" width="1800" height="1140" fetchpriority="high"></figure>
 </div>
 </div>
 
-<section id="tinh-nang"><div class="trong">
-<h2>Viết và ghi chú</h2>
-<p class="gioi">Hỗ trợ bút cảm ứng, bảng vẽ và chuột. Có bút mực, dạ quang, bút nháp, bút laser, thước kẻ, compa, bảng và 80 hình vẽ sẵn.</p>
-<div class="dan"><img src="img/bai.webp" alt="Một trang bài giảng khảo sát hàm số bậc ba trong Kazuto Note, có đồ thị, chữ tô dạ quang và nét khoanh đỏ" loading="lazy" width="1800" height="1138"></div>
-<div class="y">
-<div><h3>Nhận dạng hình vẽ tay</h3><p>Giữ yên bút ở cuối nét để chuyển nét vẽ thành đường thẳng hoặc hình chuẩn.</p></div>
-<div><h3>Chỉnh chữ viết tay</h3><p>Căn thẳng dòng, giảm độ nghiêng, làm đều cỡ chữ và khoảng cách.</p></div>
-<div><h3>Nhập và xuất tài liệu</h3><p>Nhập PDF, Word, ảnh để ghi chú trực tiếp. Xuất ra PDF hoặc PNG.</p></div>
+<section class="lab" id="tinh-nang">
+<div class="trong">
+<div class="dan"><h2>Học trên nội dung KazutoLab</h2></div>
+<div class="gap">
+<canvas aria-hidden="true" data-gap></canvas>
+<div class="buoc">
+<div><h3>Đề thi</h3><p>Gần 900 đề Đánh giá tư duy và tốt nghiệp THPT môn Toán, Vật lí, Tiếng Anh, sắp xếp theo môn và bộ đề. Mỗi đề mở thành một sổ riêng, không kèm đáp án.</p><img class="cat" src="img/kho.webp" alt="Danh sách đề Đánh giá tư duy chia theo bộ, bộ Minh họa TSA 2026 đang mở với các đề từ 01 đến 10" loading="lazy" width="1400" height="906"></div>
+<div><h3>Câu sai</h3><p>Các câu làm sai trên KazutoLab được tập hợp theo môn. Mỗi sổ gồm tối đa 30 câu, câu đến hạn ôn được xếp trước.</p><figure><img src="img/cau-sai.webp" alt="Danh sách câu sai theo môn, mỗi môn ghi số câu sai và số câu đến hạn ôn" loading="lazy" width="1400" height="569"><figcaption>Ảnh minh họa với số liệu mẫu</figcaption></figure></div>
+<div><h3>Bài học</h3><p>Hơn 360 bài học theo môn, lớp và chương. Mở bài thành sổ để ghi chú ngay trên nội dung.</p><img class="cat" src="img/bai-hoc.webp" alt="Danh sách bài học theo môn, mục Vật lý lớp 10 đang mở chương đầu với hai bài" loading="lazy" width="1400" height="906"></div>
+<div><h3>Tài khoản</h3><p>Nội dung KazutoLab yêu cầu tài khoản KazutoLab. Viết sổ, vẽ hình và sử dụng công cụ môn học không cần đăng nhập.</p><p><a href="huong-dan.html#key">Cách đăng nhập</a></p></div>
 </div>
-</div></section>
-
-<section id="mon-hoc"><div class="trong">
+</div>
+</div>
+</section>
+<section class="cong" id="mon-hoc"><div class="trong">
 <h2>Công cụ theo môn học</h2>
-<p class="gioi">Hình chèn vào trang có thể mở lại để chỉnh sửa bất cứ lúc nào.</p>
-<div class="tab" role="tablist" aria-label="Chọn môn"><button type="button" role="tab" id="t-toan" aria-controls="o-toan" aria-selected="true">Toán</button><button type="button" role="tab" id="t-hinh" aria-controls="o-hinh" aria-selected="false" tabindex="-1">Hình học</button><button type="button" role="tab" id="t-ly" aria-controls="o-ly" aria-selected="false" tabindex="-1">Vật lí</button><button type="button" role="tab" id="t-hoa" aria-controls="o-hoa" aria-selected="false" tabindex="-1">Hóa học</button><button type="button" role="tab" id="t-sinh" aria-controls="o-sinh" aria-selected="false" tabindex="-1">Sinh học</button><button type="button" role="tab" id="t-anh" aria-controls="o-anh" aria-selected="false" tabindex="-1">Tiếng Anh</button></div>
-<div class="o" role="tabpanel" id="o-toan" aria-labelledby="t-toan"><div class="dan"><img src="img/bbt.webp" alt="Bảng biến thiên của hàm số x³ − 3x trong cửa sổ công cụ" loading="lazy" width="1500" height="906"></div><p>Đồ thị hàm số, bảng biến thiên, bảng xét dấu, xác suất, thống kê, lượng giác. Kho 1.036 bài toán thực tế kèm hình minh họa.</p></div>
-<div class="o" role="tabpanel" id="o-hinh" aria-labelledby="t-hinh" hidden><div class="dan"><img src="img/hkg.webp" alt="Hình chóp S.ABCD đang dựng trong công cụ Hình không gian" loading="lazy" width="1500" height="750"></div><p>Dựng hình phẳng, hình không gian, thiết diện và hình trong hệ tọa độ Oxyz. Xoay hình bằng cách kéo, nét khuất tự đổi thành nét đứt.</p></div>
-<div class="o" role="tabpanel" id="o-ly" aria-labelledby="t-ly" hidden><div class="dan"><img src="img/conlac.webp" alt="Thí nghiệm con lắc lò xo với đồ thị li độ và năng lượng" loading="lazy" width="1500" height="917"></div><p>Mạch điện, sơ đồ lực, quang hình và các thí nghiệm mô phỏng về cơ, nhiệt, điện, sóng. Thay đổi được thông số và xem đồ thị tương ứng.</p></div>
-<div class="o" role="tabpanel" id="o-hoa" aria-labelledby="t-hoa" hidden><div class="dan"><img src="img/phantu.webp" alt="Phân tử paracetamol trong công cụ Vẽ phân tử" loading="lazy" width="1500" height="1000"></div><p>Phương trình hóa học, công thức cấu tạo, bảng tuần hoàn, bảng tính tan, dụng cụ và thí nghiệm mô phỏng.</p></div>
-<div class="o" role="tabpanel" id="o-sinh" aria-labelledby="t-sinh" hidden><div class="dan"><img src="img/tebao.webp" alt="Công cụ Quan sát tế bào" loading="lazy" width="1500" height="917"></div><p>Sơ đồ lai, phả hệ, nguyên phân, giảm phân, nhân đôi DNA, lưới thức ăn, quan sát tế bào.</p></div>
-<div class="o" role="tabpanel" id="o-anh" aria-labelledby="t-anh" hidden><div class="dan"><img src="img/tudien.webp" alt="Từ điển Anh – Việt đang mở từ learn" loading="lazy" width="1500" height="1031"></div><p>Từ điển Anh – Việt 20.131 mục từ dùng ngoại tuyến, bảng phiên âm IPA, ngữ pháp, thẻ từ vựng, ô chữ và bingo.</p></div>
+<p>Hình được chèn vào trang giữ nguyên thông số và có thể mở lại để chỉnh sửa.</p>
+<div class="mon">
+<div role="tablist" aria-label="Chọn môn" aria-orientation="vertical"><button type="button" role="tab" id="t-toan" aria-controls="o-toan" aria-selected="true">Toán</button><button type="button" role="tab" id="t-hinh" aria-controls="o-hinh" aria-selected="false" tabindex="-1">Hình học</button><button type="button" role="tab" id="t-ly" aria-controls="o-ly" aria-selected="false" tabindex="-1">Vật lí</button><button type="button" role="tab" id="t-hoa" aria-controls="o-hoa" aria-selected="false" tabindex="-1">Hóa học</button><button type="button" role="tab" id="t-sinh" aria-controls="o-sinh" aria-selected="false" tabindex="-1">Sinh học</button><button type="button" role="tab" id="t-anh" aria-controls="o-anh" aria-selected="false" tabindex="-1">Tiếng Anh</button></div>
+<div><div role="tabpanel" id="o-toan" aria-labelledby="t-toan"><figure><img src="img/bbt.webp" alt="Bảng biến thiên của hàm số x³ − 3x trong cửa sổ công cụ" loading="lazy" width="1500" height="906"><figcaption>Đồ thị hàm số, bảng biến thiên, bảng xét dấu, xác suất, thống kê và lượng giác. Thư viện gồm 1.036 bài toán thực tế có hình minh họa.</figcaption></figure></div>
+<div role="tabpanel" id="o-hinh" aria-labelledby="t-hinh" hidden><figure><img src="img/hkg.webp" alt="Hình chóp S.ABCD đang dựng trong công cụ Hình không gian" loading="lazy" width="1500" height="750"><figcaption>Hình phẳng, hình không gian, thiết diện và hình trong hệ tọa độ Oxyz. Khi xoay hình, cạnh khuất tự chuyển thành nét đứt.</figcaption></figure></div>
+<div role="tabpanel" id="o-ly" aria-labelledby="t-ly" hidden><figure><img src="img/conlac.webp" alt="Thí nghiệm con lắc lò xo với đồ thị li độ và năng lượng" loading="lazy" width="1500" height="917"><figcaption>Mạch điện, sơ đồ lực, quang hình và thí nghiệm mô phỏng về cơ, nhiệt, điện, sóng. Đồ thị cập nhật theo thông số được thay đổi.</figcaption></figure></div>
+<div role="tabpanel" id="o-hoa" aria-labelledby="t-hoa" hidden><figure><img src="img/phantu.webp" alt="Phân tử paracetamol trong công cụ Vẽ phân tử" loading="lazy" width="1500" height="1000"><figcaption>Phương trình hóa học, công thức cấu tạo, bảng tuần hoàn, bảng tính tan, dụng cụ và thí nghiệm mô phỏng.</figcaption></figure></div>
+<div role="tabpanel" id="o-sinh" aria-labelledby="t-sinh" hidden><figure><img src="img/tebao.webp" alt="Công cụ Quan sát tế bào" loading="lazy" width="1500" height="917"><figcaption>Sơ đồ lai, phả hệ, nguyên phân, giảm phân, nhân đôi DNA, lưới thức ăn và quan sát tế bào.</figcaption></figure></div>
+<div role="tabpanel" id="o-anh" aria-labelledby="t-anh" hidden><figure><img src="img/tudien.webp" alt="Từ điển Anh – Việt đang mở từ learn" loading="lazy" width="1500" height="1031"><figcaption>Từ điển Anh – Việt 20.131 mục từ sử dụng ngoại tuyến, bảng phiên âm IPA, ngữ pháp, thẻ từ vựng, ô chữ và bingo.</figcaption></figure></div></div>
+</div>
 </div></section>
-
-<section id="dung-lop"><div class="trong">
+<section class="lop" id="dung-lop"><div class="trong">
+<div>
 <h2>Giảng dạy trên lớp</h2>
-<p class="gioi">Trình chiếu toàn màn hình với thanh công cụ thu gọn gồm bút, dạ quang và laser.</p>
-<div class="hai"><div class="dan"><img src="img/chieu.webp" alt="Trang bài giảng đang trình chiếu toàn màn hình với thanh bút nhỏ ở dưới" loading="lazy" width="1800" height="1138"></div><div class="dan"><img src="img/goiten.webp" alt="Công cụ Gọi tên ngẫu nhiên vừa gọi Trần Chi trong lớp 12A1" loading="lazy" width="960" height="920"></div></div>
-<div class="y">
-<div><h3>Màn hình học sinh</h3><p>Cửa sổ riêng chỉ hiển thị trang bài, dùng cho máy chiếu hoặc chia sẻ qua Zoom, Google Meet.</p></div>
-<div><h3>Quay bài giảng</h3><p>Ghi lại trang viết cùng giọng nói và camera, lưu thành video trên máy.</p></div>
-<div><h3>Đồng hồ và gọi tên</h3><p>Đếm giờ làm bài, gọi tên ngẫu nhiên theo danh sách lớp và không gọi trùng.</p></div>
+<ul>
+<li><h3>Trình chiếu</h3><p>Hiển thị toàn màn hình với thanh công cụ thu gọn gồm bút, dạ quang và laser.</p></li>
+<li><h3>Màn hình học sinh</h3><p>Cửa sổ riêng chỉ hiển thị trang bài, dùng cho máy chiếu hoặc chia sẻ qua Zoom, Google Meet.</p></li>
+<li><h3>Quay bài giảng</h3><p>Ghi lại trang viết cùng giọng nói và camera, lưu thành video trên máy.</p></li>
+<li><h3>Quản lý lớp</h3><p>Đồng hồ đếm giờ và gọi tên ngẫu nhiên theo danh sách lớp, không gọi trùng.</p></li>
+</ul>
 </div>
+<div class="hai"><div class="to"><img src="img/chieu.webp" alt="Chế độ trình chiếu: trang đề hiện toàn màn hình, thanh bút thu gọn ở dưới cùng" loading="lazy" width="1800" height="1140"></div><div class="to"><img src="img/goiten.webp" alt="Công cụ Gọi tên ngẫu nhiên vừa gọi Trần Chi trong lớp 12A1" loading="lazy" width="960" height="920"></div></div>
 </div></section>
-
-<section id="cua-ban"><div class="trong">
-<h2>Lưu trữ và quyền riêng tư</h2>
-<p class="gioi">Mỗi sổ là một tệp .kznote trong thư mục Kazuto Note trên máy, có thể sao chép, gửi đi hoặc sao lưu như tệp thông thường.</p>
-<div class="dan"><img src="img/thu-vien.webp" alt="Thư viện Kazuto Note với bảy cuốn sổ bìa vải nhiều màu" loading="lazy" width="1800" height="1138"></div>
-<div class="y">
-<div><h3>Dữ liệu ở trên máy</h3><p>Sổ chỉ được gửi khỏi máy khi bật đồng bộ hoặc phát trực tiếp. Nếu đăng nhập KazutoLab, ứng dụng gửi kèm mã của máy.</p></div>
-<div><h3>Tự động lưu</h3><p>Nội dung được lưu trong lúc viết. Sổ đã xóa được chuyển vào Thùng rác của máy.</p></div>
-<div><h3>Đồng bộ giữa các máy</h3><p>Tùy chọn, mặc định tắt. Đồng bộ qua KazutoLab (500 MB mỗi tài khoản) hoặc Google Drive của người dùng.</p></div>
+<section class="chuc" id="to-chuc"><div class="trong">
+<div class="trai">
+<h2>Dành cho trường và trung tâm</h2>
+<p>Thông tin về dữ liệu, tài khoản và yêu cầu hệ thống phục vụ việc đánh giá trước khi triển khai.</p>
+<a class="nut" href="mailto:huyanh@kazutolab.tech?subject=Tri%E1%BB%83n%20khai%20Kazuto%20Note">Liên hệ triển khai</a>
 </div>
+<dl>
+<div><dt>Lưu trữ</dt><dd>Mỗi sổ là một tệp .kznote trong thư mục Kazuto Note trên máy của người dùng, có thể sao chép và sao lưu như tệp thông thường.</dd></div>
+<div><dt>Dữ liệu gửi đi</dt><dd>Nét viết và nội dung sổ chỉ rời khỏi máy khi người dùng bật đồng bộ, phát trực tiếp hoặc tra cứu trên web. Khi khởi động, ứng dụng kiểm tra phiên bản mới, có thể tắt trong Cài đặt. Nếu đăng nhập KazutoLab, ứng dụng gửi mã của máy để đếm số máy đang dùng tài khoản.</dd></div>
+<div><dt>Đồng bộ</dt><dd>Tùy chọn, mặc định tắt. Qua máy chủ KazutoLab với 500 MB mỗi tài khoản và tối đa 90 MB mỗi tệp, hoặc qua Google Drive của người dùng. Bản sao lưu của máy chủ KazutoLab chưa gồm sổ đồng bộ, nên người dùng cần giữ bản trên máy.</dd></div>
+<div><dt>Quyền truy cập</dt><dd>Quản trị viên máy chủ KazutoLab có thể mở các sổ đã đồng bộ lên máy chủ. Sổ chưa đồng bộ chỉ có trên máy của người dùng.</dd></div>
+<div><dt>Tài khoản</dt><dd>Mỗi tài khoản KazutoLab sử dụng đồng thời trên tối đa 2 máy.</dd></div>
+<div><dt>Cập nhật</dt><dd>Gói cập nhật được ký số. Ứng dụng kiểm tra chữ ký và chỉ cài đặt khi người dùng xác nhận.</dd></div>
+<div><dt>Ngoại tuyến</dt><dd>Viết sổ và công cụ môn học hoạt động không cần mạng. Nội dung KazutoLab, đồng bộ và phát trực tiếp cần kết nối mạng.</dd></div>
+<div><dt>Yêu cầu hệ thống</dt><dd>Máy Mac dùng chip Apple (M1 trở lên), hoặc máy tính Windows 10 và 11 bản 64-bit. Ứng dụng chưa được Apple và Microsoft xác nhận, vì vậy cần cho phép ở lần mở đầu tiên. Phiên bản Windows đang trong giai đoạn thử nghiệm.</dd></div>
+</dl>
 </div></section>
 
-<div class="tai" id="tai"><div class="trong">
-<div><h2>Tải Kazuto Note</h2><p>Yêu cầu máy Mac dùng chip Apple (M1 trở lên). Không cần tài khoản. Nội dung và đồng bộ KazutoLab cần <a href="#key">đăng nhập</a>. Phiên bản Windows đang được thử nghiệm.</p></div>
-<div><a class="nut" href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-mac.dmg">Tải bản cho Mac</a><small>Phiên bản 0.0.5 (7,8 MB)</small></div>
-</div></div>
-
-<section id="huong-dan"><div class="trong">
-<h2>Hướng dẫn sử dụng</h2>
-<ol class="buoc">
-<li id="cai"><h3>Cài đặt</h3><div><p>Mở tệp .dmg vừa tải, kéo Kazuto Note vào thư mục Ứng dụng.</p><p>Trong lần mở đầu tiên, macOS có thể chặn do ứng dụng chưa được Apple xác nhận. Vào <b>Cài đặt hệ thống → Quyền riêng tư &amp; Bảo mật</b>, cuộn xuống và chọn <b>Vẫn mở</b>.</p></div></li>
-<li><h3>Tạo sổ và viết</h3><div><p>Chọn <b>Sổ mới</b> hoặc nhấn <kbd>⌘ N</kbd>, đặt tên sổ. Màu mực, dạ quang và cỡ nét nằm trên thanh công cụ.</p><p>Chọn <b>Kiểu giấy</b> để đổi mẫu giấy. Nút bên cạnh dùng để chuyển sang bảng phấn.</p></div></li>
-<li><h3>Chèn hình và công thức</h3><div><p>Chọn <b>Chèn</b>, tìm công cụ theo môn học hoặc theo tên. Thiết lập nội dung, sau đó chọn <b>Chèn vào trang</b>.</p><p>Chạm đúp vào hình trên trang để chỉnh sửa.</p><img src="img/chen.webp" alt="Bảng Chèn với các môn ở bên trái và ô tìm công cụ ở trên" loading="lazy" width="1500" height="1157"></div></li>
-<li id="key"><h3>Đăng nhập KazutoLab</h3><div><p>Chỉ cần khi mở đề, câu sai, bài học KazutoLab hoặc đồng bộ sổ qua KazutoLab.</p><p>Trong thư viện, chọn <b>KazutoLab</b>, sau đó chọn <b>Đăng nhập KazutoLab</b>. Trình duyệt mở trang KazutoLab, chọn <b>Cho phép</b> rồi quay lại ứng dụng.</p><p>Mỗi tài khoản dùng cùng lúc trên tối đa 2 máy.</p><p>Chưa có tài khoản: liên hệ KazutoLab qua <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a>, email <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> hoặc <a href="https://www.facebook.com/huyanhnongdo">Facebook</a>.</p></div></li>
-<li><h3>Mở đề và bài học KazutoLab</h3><div><p>Trong thư viện, chọn <b>KazutoLab</b>, sau đó chọn <b>Đề thi</b>, <b>Câu sai</b> hoặc <b>Bài học</b>. Nội dung được chia theo môn, theo bộ đề hoặc chương. Chọn một mục để tạo sổ mới từ nội dung đó.</p><p>Đề thi và câu sai không kèm đáp án. Mỗi lần mở, mục Câu sai lấy tối đa 30 câu, ưu tiên câu đến hạn ôn.</p></div></li>
-<li><h3>Trình chiếu</h3><div><p>Nhấn <kbd>⇧ ⌘ P</kbd> để trình chiếu toàn màn hình. Chọn <b>Kết thúc</b> để thoát.</p></div></li>
-<li><h3>Xuất và sao lưu</h3><div><p>Chọn <b>Xuất file</b> hoặc nhấn <kbd>⌘ E</kbd> để xuất PDF, PNG. Tệp được lưu trong thư mục Tải về.</p><p>Để sao lưu, sao chép thư mục Kazuto Note sang USB hoặc ổ đĩa khác.</p></div></li>
-<li><h3>Đồng bộ sổ</h3><div><p>Vào <b>Cài đặt → Đồng bộ</b>, chọn <b>Bật đồng bộ KazutoLab</b> trên từng máy. Mỗi tệp tối đa 90 MB.</p><p>Sổ được lưu trên máy chủ KazutoLab, người quản trị máy chủ có thể mở được. Khi tắt đồng bộ, có thể xóa toàn bộ bản trên máy chủ; sổ trên máy được giữ nguyên.</p></div></li>
-</ol>
-</div></section>
-
-<section id="phim"><div class="trong">
-<h2>Phím tắt</h2>
-<table class="phim"><tbody>
-<tr><td>Giữ yên bút cuối nét</td><td>Chuyển nét vẽ thành đường thẳng hoặc hình</td></tr>
-<tr><td>Giữ <kbd>Shift</kbd> khi viết</td><td>Kẻ thẳng theo góc 0°, 45°, 90°</td></tr>
-<tr><td>Giữ <kbd>Space</kbd> rồi kéo</td><td>Kéo trang</td></tr>
-<tr><td><kbd>⌘</kbd> + lăn chuột</td><td>Phóng to, thu nhỏ (trackpad: chụm hai ngón)</td></tr>
-<tr><td><kbd>⌘ Z</kbd> và <kbd>⇧ ⌘ Z</kbd></td><td>Hoàn tác, làm lại</td></tr>
-<tr><td><kbd>⌘ K</kbd></td><td>Tìm lệnh và công cụ</td></tr>
-<tr><td>Chạm đúp vào hình, chữ</td><td>Chỉnh sửa</td></tr>
-</tbody></table>
-<p class="gioi">Tùy chỉnh phím tắt trong <b>Cài đặt → Phím tắt</b>.</p>
-</div></section>
-
-<section id="hoi-dap"><div class="trong">
-<h2>Câu hỏi thường gặp</h2>
-<div style="margin-top:20px">
-<details><summary>Có bắt buộc đăng nhập không?</summary><p>Không. Tài khoản KazutoLab chỉ cần khi mở đề, câu sai, bài học hoặc đồng bộ qua KazutoLab. Đăng xuất không ảnh hưởng tới sổ trên máy.</p></details>
-<details><summary>Chuyển sang máy khác như thế nào?</summary><p>Sao chép thư mục Kazuto Note sang máy mới, hoặc bật đồng bộ trên cả hai máy. Nếu tài khoản KazutoLab đã dùng đủ 2 máy, đăng xuất ở máy cũ trước.</p></details>
-<details><summary>Có sử dụng được khi không có mạng không?</summary><p>Có. Kết nối mạng chỉ cần khi đăng nhập, kiểm tra bản mới, mở nội dung KazutoLab, mở trang web, phát trực tiếp và đồng bộ sổ.</p></details>
-<details><summary>Cập nhật phiên bản mới như thế nào?</summary><p>Từ phiên bản 0.0.2, ứng dụng thông báo khi có bản mới. Chọn <b>Cập nhật</b> để cài đặt, sổ được giữ nguyên. Người dùng phiên bản 0.0.1 cần tải lại bộ cài từ trang này.</p></details>
-<details><summary>Có bắt buộc dùng bút cảm ứng không?</summary><p>Không. Ứng dụng dùng được với chuột và trackpad. Nên dùng bút hoặc bảng vẽ nếu viết nhiều.</p></details>
-<details><summary>Có phiên bản cho Windows và iPad không?</summary><p>Phiên bản Windows đang được thử nghiệm. Hiện chưa có phiên bản cho iPad và điện thoại.</p></details>
-</div></div></section>
+<section class="cuoi" id="tai">
+<div class="trong">
+<div><h2>Tải Kazuto Note</h2><p>Sử dụng ngay sau khi cài đặt, không cần tài khoản. Đăng nhập KazutoLab khi cần mở đề thi, câu sai, bài học hoặc đồng bộ sổ.</p>
+<div class="hang"><a class="nut" href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-mac.dmg">Tải bản cho Mac</a><a class="nut phu" href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-windows.exe">Tải bản cho Windows</a><a href="huong-dan.html#cai">Hướng dẫn cài đặt</a></div></div>
+<canvas aria-hidden="true" data-hac></canvas>
+</div>
+</section>
 </main>
-<footer><div class="trong"><span>© 2026 KazutoLab</span><span>Liên hệ: <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a> &nbsp; <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> &nbsp; <a href="https://www.facebook.com/huyanhnongdo">Facebook</a></span><span><a href="#huong-dan">Hướng dẫn</a> &nbsp; <a href="#hoi-dap">Câu hỏi thường gặp</a> &nbsp; <a href="#tai">Tải về</a></span></div></footer>
-<script>
-{ // Trang vở viết thử
-  const cv = document.querySelector('canvas'), cx = cv.getContext('2d'), nut = [...document.querySelectorAll('[data-m]')]
-  const BUT = { muc: ['#1a2033', 3.2], do: ['#cf2f36', 3.4], quang: ['rgb(255 223 61 / .5)', 20], xanh: ['#1f3f8f', 3.4] }
-  let net = [], dang = null, but = 'muc', mau = []
-  const ve = ({ b, d }) => {
-    const [c, w] = BUT[b]; cx.strokeStyle = c; cx.lineWidth = w; cx.lineCap = cx.lineJoin = 'round'; cx.beginPath(); cx.moveTo(d[0][0], d[0][1])
-    for (let i = 1; i < d.length - 1; i++) cx.quadraticCurveTo(d[i][0], d[i][1], (d[i][0] + d[i + 1][0]) / 2, (d[i][1] + d[i + 1][1]) / 2)
-    const z = d.at(-1); cx.lineTo(z[0] + .01, z[1]); cx.stroke()
-  }
-  const lai = () => { cx.clearRect(0, 0, cv.width, cv.height); [...mau, ...net].forEach((n) => n.d.length && ve(n)); if (dang) ve(dang) }
-  // Hình mẫu: trục, parabol, khoanh đỏ. Chỉ vẽ khi bên phải còn chỗ trống.
-  const hinh = () => {
-    const w = cv.clientWidth, h = cv.clientHeight; if (w < 1180) return []
-    const x = w - 235, y = h * .56, k = 46, doan = (n, f) => Array.from({ length: n + 1 }, (_, i) => f(i / n))
-    return [
-      { b: 'xanh', d: doan(20, (t) => [x - 150 + 310 * t, y + Math.sin(t * 5) * 1.2]) }, { b: 'xanh', d: [[x + 148, y - 9], [x + 161, y], [x + 148, y + 9]] },
-      { b: 'xanh', d: doan(20, (t) => [x + Math.sin(t * 4) * 1.2, y + 105 - 320 * t]) }, { b: 'xanh', d: [[x - 9, y - 203], [x, y - 216], [x + 9, y - 203]] },
-      { b: 'do', d: doan(44, (t) => { const u = -2.15 + 4.3 * t; return [x + 14 + u * k, y + 62 - u * u * k * 1.02] }) },
-      { b: 'quang', d: doan(8, (t) => [x - 26 + 82 * t, y + 64]) },
-    ]
-  }
-  let hen
-  const dien = () => {
-    cancelAnimationFrame(hen); const dich = hinh(), tong = dich.reduce((s, n) => s + n.d.length, 0), bat = performance.now()
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { mau = dich; return lai() }
-    const buoc = (gio) => { let con = Math.min(tong, (gio - bat - 350) / 1500 * tong); mau = dich.map((n) => { const m = { b: n.b, d: n.d.slice(0, Math.max(0, Math.ceil(con))) }; con -= n.d.length; return m }); lai(); if (gio - bat < 1900) hen = requestAnimationFrame(buoc) }
-    hen = requestAnimationFrame(buoc)
-  }
-  let rong = 0
-  const co = () => { const r = devicePixelRatio || 1; cv.width = cv.clientWidth * r; cv.height = cv.clientHeight * r; cx.setTransform(r, 0, 0, r, 0, 0); if (rong && rong !== cv.clientWidth) { cancelAnimationFrame(hen); mau = hinh() } rong = cv.clientWidth; lai() }
-  const cho = (e) => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top] }
-  cv.addEventListener('pointerdown', (e) => { if (e.button) return; cv.setPointerCapture(e.pointerId); dang = { b: but, d: [cho(e)] }; lai() })
-  cv.addEventListener('pointermove', (e) => { if (!dang) return; for (const p of e.getCoalescedEvents?.() ?? [e]) dang.d.push(cho(p)); lai() })
-  const thoi = () => { if (dang) net.push(dang); dang = null }
-  cv.addEventListener('pointerup', thoi); cv.addEventListener('pointercancel', () => { dang = null; lai() })
-  nut.forEach((n) => n.addEventListener('click', () => { but = n.dataset.m; nut.forEach((m) => m.setAttribute('aria-pressed', m === n)) }))
-  document.querySelector('[data-xoa]').addEventListener('click', () => { net = []; mau = []; cancelAnimationFrame(hen); lai() })
-  co(); dien(); new ResizeObserver(co).observe(cv)
-}
-{ // Chọn môn
-  const tab = [...document.querySelectorAll('[role=tab]')]
-  const mo = (t) => tab.forEach((x) => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on })
-  tab.forEach((t, i) => { t.addEventListener('click', () => mo(t)); t.addEventListener('keydown', (e) => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const k = tab.at((i + d) % tab.length); mo(k); k.focus() }) })
-}
-</script>
+<footer><div class="trong"><span>© 2026 KazutoLab</span><span>Liên hệ: <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a> <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> <a href="https://www.facebook.com/huyanhnongdo">Facebook</a></span><span><a href="huong-dan.html">Hướng dẫn sử dụng</a> <a href="huong-dan.html#hoi-dap">Câu hỏi thường gặp</a></span></div></footer>
+<script type="module" src="trang.js"></script>
 </body>
 </html>

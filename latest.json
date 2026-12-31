@@ -5,6 +5,10 @@
     "darwin-aarch64": {
       "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.5/Kazuto-Note-mac.app.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKYzdvenhTajZZQ05RNzBWSjNxd3BNUTkwaGNBQWM4cmZqQnFvZFFWV2IvU1hrZWR0OVZKV3pyTzhjODkrZ3BxRWV4c3hTTlV2b1QrWXRQVkI4U2VPUVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEzNTY1CWZpbGU6S2F6dXRvIE5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMC41Clg5RnUzYjJPMmVUSWNRVXBLbUh2bi9MdytSK3R5RUEvOUdBakI2VWtuSWRrKzJtUkJ6NGc4ME43RG5XTk45RDVLN3I4dnlsNlVuK3NSU1hxbnM1U0JnPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.5/Kazuto-Note-windows.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKYzREMjQxVzRiSzhTSmF2bHVXVkZNUDcxUzA1TzI5UFFuTllCU052bytrZzEwVy9QWlZWRk5STzNvUEdxendMZWludjJnMjdjbmRBTWNmZjR1Z2Y4Z2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE3MTcxCWZpbGU6S2F6dXRvLU5vdGUtd2luZG93cy5leGUKUFhuMzVsNEZxdzhBb2RpUHFwcm9HbEErMnVRbTFmSFkwaEpMT21GSDhISXl2d2lETTFyU1pHMnpycTJTUWNtdVVMN0UvUTM0cjdqY243cTJxZ0lQREE9PQo="
     }
   }
 }
