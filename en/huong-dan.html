@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazuto Note user guide</title>
+<meta name="description" content="Installation, notebooks, figures, presenting, signing in to KazutoLab, sync, shortcuts and frequently asked questions.">
+<link rel="alternate" hreflang="vi" href="https://note.kazutolab.tech/huong-dan.html">
+<link rel="alternate" hreflang="en" href="https://note.kazutolab.tech/en/huong-dan.html">
+<link rel="alternate" hreflang="x-default" href="https://note.kazutolab.tech/huong-dan.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#faf7f2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kazuto Note user guide">
+<meta property="og:description" content="Installation, notebooks, figures, presenting, signing in to KazutoLab, sync, shortcuts and frequently asked questions.">
+<meta property="og:image" content="https://note.kazutolab.tech/img/chia-se-en.jpg">
+<meta property="og:url" content="https://note.kazutolab.tech/en/huong-dan.html">
+<link rel="preload" href="../font/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../font/plus-jakarta-sans-vietnamese-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../kieu.css">
+</head>
+<body>
+<a class="vao" href="#noi-dung">Skip to main content</a>
+<header class="dau"><div class="trong">
+<a href="./" aria-label="Kazuto Note, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233 56" fill="none" aria-hidden="true"><path d="M18.3 43.2L29.5 45.68L13.42 54.75L16.05 45.16Z" fill="rgb(138, 26, 26)"></path><path d="M2.52 20.13L16.76 37.79L17.87 30.42ZM44.31 1.05L19.88 24.47L17.26 42.43L32.7 31.33ZM59.45 18.61L49.56 15.48L47.44 17.1L40.88 27.39L34.82 31.84L43.2 37.89L50.97 18.81L51.07 20.33ZM18.07 43.54L56.02 51.32L44.92 40.82L33.71 32.44Z" fill="rgb(187, 37, 37)"></path><circle cx="59.99" cy="10.85" r="4.66" fill="rgb(245, 165, 36)"></circle><g fill-rule="evenodd"><path d="M63.39 20.83L63.39 42.94L69.64 42.94L69.75 34.86L76.71 42.94L84.48 42.94C81.5 39.13 78.09 35.65 74.99 31.94L85.39 20.83L77.72 20.83L71.16 27.6C69.75 29.16 68.32 30.8 66.72 32.14L66.62 30.93C67.76 29.79 68.66 28.46 69.64 27.19L69.64 20.73L63.39 20.83Z" fill="rgb(15, 23, 42)"></path><path d="M94.27 41.63L94.47 41.93L94.47 43.04L99.62 43.04L99.62 26.99L95.69 26.99L94.78 28.5C93.52 27.52 92.17 26.79 90.54 26.79C89.08 26.79 87.81 26.96 86.5 27.67C82.84 29.66 81.46 34.51 82.9 38.3C84.23 41.78 88.12 44.44 91.85 43.11C92.81 42.77 93.5 42.27 94.27 41.63ZM90.84 31.8C92.56 31.8 94.15 33.09 94.27 34.86C94.39 36.52 92.99 38.18 91.35 38.4C89.53 38.63 87.79 37.17 87.61 35.37C87.43 33.51 89 31.8 90.84 31.8Z" fill="rgb(15, 23, 42)"></path><path d="M101.64 26.99L101.64 31.43L107.5 31.53L101.34 40.21L101.34 42.94L115.67 43.04L115.67 38.4L110.62 38.5C109.92 38.57 109.3 38.61 108.61 38.5L115.67 28.2L115.57 26.99L101.64 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M116.68 26.99L116.68 29.61C116.5 31.43 116.5 33.36 116.68 35.17L116.69 37.79C116.79 38.76 117.21 39.89 117.72 40.72C118.94 42.69 121 43.24 123.14 43.45C126.09 43.74 129.5 42.75 130.94 39.91C131.78 38.24 131.72 36.29 131.72 34.46C131.72 31.97 131.75 29.46 131.62 26.99L126.67 26.99L126.67 33.75C126.67 34.86 126.9 36.27 126.4 37.29C126.13 37.81 125.69 38.14 125.26 38.5L123.04 38.5L122.06 37.59C121.4 36.6 121.76 35.23 121.73 34.16C121.68 32.68 121.63 31.15 121.63 29.61C121.63 28.71 121.77 27.89 121.63 26.99L116.68 26.99Z" fill="rgb(15, 23, 42)"></path><path d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(15, 23, 42)"></path><path d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(15, 23, 42)"></path></g><g fill-rule="evenodd"><path d="M163.8 43.04V20.83H169.3L177.2 33.6V20.83H182.6V43.04H177.15L169.2 30.15V43.04Z" fill="rgb(187, 37, 37)"></path><path transform="translate(40.1 0)" d="M144.44 34.96L144.63 36.88C145.26 40.59 148.24 43.08 151.91 43.44C156.49 43.9 160.94 40.36 161.39 35.77C161.52 34.51 161.41 33.02 160.96 31.84C159.82 28.84 156.72 26.69 153.52 26.69C150.44 26.69 147.29 28.22 145.68 30.93C144.95 32.16 144.58 33.56 144.44 34.96ZM152.81 31.73C154.56 31.68 156.07 33.04 156.25 34.76C156.42 36.46 155.02 38.22 153.32 38.4C151.4 38.6 149.6 37.16 149.59 35.17C149.57 33.43 151.06 31.79 152.81 31.73Z" fill="rgb(187, 37, 37)"></path><path transform="translate(69.2 0)" d="M135.15 23.26L135.15 26.79L134.85 26.98L133.03 26.99L133.03 31.43L134.95 31.43L135.15 31.73L135.15 33.85C135.15 36.56 134.52 40.25 136.87 42.2L138.48 43.07C139.22 43.34 139.93 43.34 140.7 43.34C141.72 43.34 142.67 43.06 143.63 42.74L143.63 38.19C142.95 38.41 142.31 38.52 141.61 38.6L140.9 38.3C140.31 37.34 140.4 36.48 140.4 35.37L140.4 31.53L143.93 31.43L144.03 27.09L140.5 26.99L140.4 19.62L135.15 23.26Z" fill="rgb(187, 37, 37)"></path><path d="M230.4 36.65C230.65 35.85 230.72 34.9 230.62 33.8C230.18 29.45 226.75 26.69 222.45 26.69C217.75 26.69 214.1 30.35 214.1 35.06C214.1 39.88 217.62 43.44 222.75 43.44C225.7 43.44 228.15 42.3 229.85 40.35L226.75 37.6C225.65 38.48 224.35 38.95 222.85 38.95C220.8 38.95 219.45 37.98 219.15 36.65ZM219.22 33.3C219.62 31.9 220.88 31.05 222.45 31.05C224.1 31.05 225.3 31.95 225.62 33.3Z" fill="rgb(187, 37, 37)"></path></g></svg></a>
+<nav aria-label="Pages"><a class="an" href="./#tinh-nang">Features</a><a class="an" href="./#dung-lop">In class</a><a href="huong-dan.html" aria-current="page">Guide</a></nav>
+<div class="tieng" role="group" aria-label="Language"><a lang="vi" hreflang="vi" aria-label="Tiếng Việt" href="../huong-dan.html">VI</a><a lang="en" hreflang="en" aria-label="English" aria-current="true" href="#noi-dung">EN</a></div>
+</div></header>
+<main id="noi-dung">
+<div class="ten"><div class="trong"><h1>User guide</h1></div></div>
+<div class="trong sach">
+<nav aria-label="Contents"><a href="#huong-dan">Getting started</a><a href="#key">Signing in</a><a href="#phim">Shortcuts</a><a href="#hoi-dap">Frequently asked questions</a></nav>
+<div>
+<section id="huong-dan"><h2>Getting started</h2>
+<p style="margin-top:20px">To use the app in English, open <b>Menu chính</b> (top left of a notebook) and choose <b>English</b>.</p>
+<ol class="viec">
+<li id="cai"><h3>Installation</h3><div><p><b>On Mac:</b> open the downloaded .dmg file and drag Kazuto Note to the Applications folder.</p><p>The first time it opens, macOS may block the app because it has not been verified by Apple. Go to <b>System Settings → Privacy &amp; Security</b>, scroll down and choose <b>Open Anyway</b>.</p><p><b>On Windows:</b> open the downloaded .exe file and follow the steps. If Windows shows a warning because the app has not been verified by Microsoft, choose <b>More info</b>, then <b>Run anyway</b>.</p></div></li>
+<li><h3>Creating a notebook and writing</h3><div><p>Choose <b>New notebook</b> or press <kbd>⌘ N</kbd>, then name the notebook. The toolbar holds 8 ready-made pens, each with its own type, colour and stroke size. Choose the round button to the left of the pens to change these and save them to a slot.</p><p>Open the <b>Main menu</b> at the top left and choose <b>Paper</b> to change the paper, or <b>Toggle paper and chalkboard</b>.</p></div></li>
+<li><h3>Inserting figures and formulas</h3><div><p>Choose <b>Insert</b> and find a tool by subject or by name. Set it up, then choose <b>Insert into page</b>.</p><p>Double-tap a figure on the page to edit it.</p><img src="../img/chen.webp" alt="The Insert panel with subjects on the left and a search box at the top" loading="lazy" width="1500" height="1157"></div></li>
+<li id="key"><h3>Signing in to KazutoLab</h3><div><p>The first time the app opens, choose <b>Sign in with KazutoLab</b>. The browser opens KazutoLab; choose <b lang="vi">Cho phép</b> (Allow), then return to the app.</p><p>Each account works on up to 2 computers at a time, and up to 4 different computers within 30 days.</p><p>To request an account, contact KazutoLab on <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a>, by email at <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> or on <a href="https://www.facebook.com/huyanhnongdo">Facebook</a>.</p></div></li>
+<li><h3>Opening KazutoLab exams and lessons</h3><div><p>In the library, choose <b>KazutoLab</b>, then <b>Exams</b>, <b>Mistakes</b> or <b>Lessons</b>. Content is grouped by subject, then by series or chapter. Choose an item to create a notebook from it. This content is in Vietnamese.</p><p>Exams and mistakes do not include answers. Mistakes loads up to 30 questions at a time, with those due for review first.</p></div></li>
+<li><h3>Presenting</h3><div><p>Press <kbd>⇧ ⌘ P</kbd> to present in full screen. Choose <b>End</b> to exit.</p></div></li>
+<li><h3>Exporting and backing up</h3><div><p>Choose <b>Export</b> or press <kbd>⌘ E</kbd> to export PDF or PNG. Files are saved in the Downloads folder. Press <kbd>⌘ P</kbd> to print.</p><p>To back up, copy the Kazuto Note folder to a USB drive or another disk.</p></div></li>
+<li><h3>Syncing notebooks</h3><div><p>Go to <b>Settings → Sync</b> and choose <b>Turn on KazutoLab sync</b> on each computer. Each account has 500 MB, with up to 90 MB per file. Google Drive can be used instead of KazutoLab.</p><p>Synced notebooks are stored on the KazutoLab server, where the server administrator can open them. Server backups do not yet include synced notebooks, so keep the copies on your computer. When sync is turned off, all copies on the server can be deleted; notebooks on the computer are kept.</p></div></li>
+</ol>
+</section>
+<section id="phim"><h2>Shortcuts</h2>
+<table><tbody>
+<tr><td>Hold the pen still at the end of a stroke</td><td>Turn the stroke into a straight line or shape</td></tr>
+<tr><td>Hold <kbd>Shift</kbd> while writing</td><td>Draw straight lines at 0°, 45° and 90°</td></tr>
+<tr><td>Hold <kbd>Space</kbd> and drag</td><td>Move the page</td></tr>
+<tr><td><kbd>⌘</kbd> + scroll</td><td>Zoom in and out (trackpad: pinch)</td></tr>
+<tr><td><kbd>⌘ Z</kbd> and <kbd>⇧ ⌘ Z</kbd></td><td>Undo, redo</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Return to the pen</td></tr>
+<tr><td><kbd>V</kbd></td><td>Turn Continuous writing on or off: the page moves up a line when writing reaches the margin</td></tr>
+<tr><td><kbd>⌘ R</kbd></td><td>Convert the selected handwriting to text</td></tr>
+<tr><td><kbd>⌘ K</kbd></td><td>Find commands and tools</td></tr>
+<tr><td>Double-tap a figure or text</td><td>Edit</td></tr>
+</tbody></table>
+<p style="margin-top:20px">On Windows, use <kbd>Ctrl</kbd> instead of <kbd>⌘</kbd>.</p>
+<p style="margin-top:8px">Shortcuts can be changed in <b>Settings → Shortcuts</b>.</p>
+</section>
+<section id="hoi-dap"><h2>Frequently asked questions</h2>
+<div style="margin-top:24px">
+<details><summary>Is signing in required?</summary><p>Yes. A KazutoLab account is needed to open notebooks. Signing out or an expired session does not affect the notebooks on the computer.</p></details>
+<details><summary>How do I move to another computer?</summary><p>Copy the Kazuto Note folder to the new computer, or turn on sync on both. If the KazutoLab account is already in use on 2 computers, sign out on the old one first.</p></details>
+<details><summary>Does it work without an internet connection?</summary><p>Yes, for up to 24 hours after the last connection. Writing and saving continue as normal during that time. After 24 hours, the app saves all notebooks and asks to reconnect; the notebooks stay on the computer. A connection is needed to sign in, renew the session, check for updates, open KazutoLab content or web pages, stream live and sync notebooks.</p></details>
+<details><summary>Where are notebooks stored?</summary><p>Each notebook is a .kznote file in the Kazuto Note folder on the computer. It can be copied and backed up like any other file.</p></details>
+<details id="du-lieu"><summary>What data does the app send?</summary><p>Handwriting and notebook content leave the computer only when sync, live streaming or web lookup is used. At startup, the app checks for a new version; this can be turned off in Settings. When signing in, each time it opens and about every half hour while in use, the app sends a code for the computer to KazutoLab to check the session and count the computers using the account.</p></details>
+<details><summary>How do I update?</summary><p>From version 0.0.2, the app shows a notice when a new version is available. Choose <b>Update</b> to install it; notebooks are kept. Updates are digitally signed, and the app checks the signature before installing. Version 0.0.1 must be replaced with a new installer from this site.</p></details>
+<details><summary>Is a stylus required?</summary><p>No. The app works with a mouse or trackpad. A stylus or pen tablet is recommended for longer writing.</p></details>
+<details><summary>Is there a Windows or iPad version?</summary><p>A version for 64-bit Windows 10 and 11 is available and is still in testing, so back up notebooks regularly. There is no iPad or phone version yet.</p></details>
+</div></section>
+</div>
+</div>
+</main>
+<footer><div class="trong"><span>© 2026 KazutoLab</span><span>Contact: <a href="https://zalo.me/0949875200">Zalo 0949 875 200</a> <a href="mailto:huyanh@kazutolab.tech">huyanh@kazutolab.tech</a> <a href="https://www.facebook.com/huyanhnongdo">Facebook</a></span><span><a href="./">Home</a> <a href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-mac.dmg">Download for Mac</a> <a href="https://github.com/huyanhnongdo/kazuto-note/releases/latest/download/Kazuto-Note-windows.exe">Download for Windows</a></span></div></footer>
+<script src="../tieng.js"></script>
+</body>
+</html>

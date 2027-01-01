@@ -1,14 +1,14 @@
 {
-  "version": "0.0.7",
-  "pub_date": "2027-01-01T01:43:58.316Z",
+  "version": "0.0.8",
+  "pub_date": "2027-01-01T05:16:56.995Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.7/Kazuto-Note-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKY3h1VUhJTzQyRVlvcGs4OS9xTjVlcE1DNU9SRGVCNkEya00wNTVmYzdtaHRIMEIySXdOeFlmSTBTQ2M5TDBqeDcrazBLWTVJYUZLZGFFUFB0RjU0RGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY3ODMxCWZpbGU6S2F6dXRvIE5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43Ck51TG14TVd3VmJ4cGg4ZHhNWXQ1ZmVwdHZnTW1maEtxQmh4OGtFQUFSMko5Q0F1Qjh6OEJ0R2RBUS8rUVlVSTdpQW11ekMzUXRwU1hMU0FWSWZxTURBPT0K"
+      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.8/Kazuto-Note-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKY3pyaDJJTFlDMWFxelZiZ29QcWNocG9JZEwxeUdqRVlNelZFRmh5eEdwakJoWW8vWUNNVFl4QlhGdlppeXJjVlZpTm4rT0lQakliRksyQXAyR0Y0NHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgwNjA3CWZpbGU6S2F6dXRvIE5vdGUuYXBwLnRhci5negl2ZXJzaW9uOjAuMC44CkRmWWh0dFNiZ3RYUndrbndmR1UxaEdUMFBESm5KRHZTMDUwVFhZZUVNRHZOb2lNdFZycEF1NU1LTUNNaC9GY0JIVUV6MFZlYWEySlpjaEJRRlBVTkJBPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.7/Kazuto-Note-windows.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKYy94eUNzVlpWM2Mra2dXL3hwazY1N2d6WENRbW5tRjl2clB3QlZ5U3BoK29mUStpbFFKT1FrSVBZY3NkcW5XU1ZGR2Z3cWlxYW8vaXBSaXJRUUU5MkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY3ODM4CWZpbGU6S2F6dXRvLU5vdGUtd2luZG93cy5leGUKaFVWVU41MENiN3NYY28zT1pST1I2ZWkrQTFIcXJYRVI4a3o0R2tuRTdlaWt2c2N3ZTVUS0t5VjdlS3JBWG9hWENJWDdxcStzRlVML1Z4NnhabG8yQWc9PQo="
+      "url": "https://github.com/huyanhnongdo/kazuto-note/releases/download/v0.0.8/Kazuto-Note-windows.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV2puV2xFNFJKY3lwQVV4RmhqUUNoTWMvQXFNenNZdHUvbmNqVWpudkE2d3F4NGhxaG1uTUx5YThJL0xnWTJiNk01WlR1bUZENTV6VWZBRnF4SmxlRnowZzkxMVFpOHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgwNjE2CWZpbGU6S2F6dXRvLU5vdGUtd2luZG93cy5leGUKNFBoV3hJcmNNcEhhOUpiSkNNVUZUUFZsK29PMWpzM3RFcFZjSHY5UmVVbFhQNU9YblMvaEx5b21CR25nazRqSWFvQWJiMzhycjBFODR0akhGOGdpQ1E9PQo="
     }
   }
 }

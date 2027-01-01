@@ -32,6 +32,11 @@ img{display:block;max-width:100%;height:auto}
 .dau nav a{text-decoration:none;padding:10px 0;border-bottom:3px solid transparent}
 .dau nav a:hover,.dau nav a[aria-current]{border-color:var(--do)}
 
+.tieng{display:flex;flex:none;padding:3px;border-radius:12px;background:#ece6dc;font-weight:700;font-size:14px;line-height:1}
+.tieng a{display:grid;place-items:center;min-width:42px;min-height:38px;border-radius:9px;color:var(--nhat);text-decoration:none;transition:color .16s,background .16s}
+.tieng a:hover{color:var(--muc)}
+.tieng a[aria-current]{background:#fff;color:var(--do);box-shadow:0 1px 3px rgb(60 10 10/.16)}
+
 /* Màn đầu: tờ giấy trải ra */
 .mo{position:relative;background:var(--nen);overflow:clip;min-height:min(860px,calc(100svh - 76px));display:grid;align-items:center}
 .mo>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -82,16 +87,6 @@ img{display:block;max-width:100%;height:auto}
 .lop .hai .to{rotate:2deg}
 .lop .hai .to+.to{position:absolute;right:-2%;bottom:0;width:44%;rotate:-4deg}
 
-/* Tổ chức */
-.chuc{background:#fff;padding-block:clamp(72px,9vw,136px)}
-.chuc .trong{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(36px,6vw,104px);align-items:start}
-.chuc .trai{position:sticky;top:112px}
-.chuc .trai p{color:var(--nhat);margin:20px 0 32px;max-width:27em}
-.chuc dl>div{display:grid;grid-template-columns:minmax(150px,.42fr) minmax(0,1fr);gap:4px 28px;padding:22px 0;border-top:1px solid var(--vien)}
-.chuc dl>div:last-child{border-bottom:1px solid var(--vien)}
-.chuc dt{font-weight:700;font-size:19px}
-.chuc dd{color:var(--nhat);margin:0}
-
 /* Kết */
 .cuoi p{color:#cfd7e5}
 .cuoi .nut{box-shadow:none}
@@ -131,16 +126,16 @@ details p{color:var(--nhat);max-width:42em;padding-bottom:24px}
 
 @media(max-width:900px){
 .mo>svg{inset:auto 0 0;height:calc(78vw + 100px)}
-.mo>.trong,.lop>.trong,.chuc .trong,.cuoi>.trong,.sach{grid-template-columns:minmax(0,1fr)}
+.mo>.trong,.lop>.trong,.cuoi>.trong,.sach{grid-template-columns:minmax(0,1fr)}
 .mo .to{width:112%;margin:56px -12% 0 0}
 .gap{grid-template-columns:minmax(0,1fr)}.gap canvas{top:64px;height:34svh;z-index:2;background:var(--dem)}.buoc>div,.buoc>div:last-child{min-height:0;padding-block:28px 72px}
 .mon{grid-template-columns:minmax(0,1fr)}.mon [role=tablist]{grid-template-columns:repeat(3,1fr)}.mon [role=tab]{padding:13px 12px;font-size:17px}
-.chuc .trai,.sach>nav{position:static}.cuoi canvas{max-width:420px}
+.sach>nav{position:static}.cuoi canvas{max-width:420px}
 }
 @media(max-width:560px){
 .buoc img.cat,.mon figure img{object-fit:cover;aspect-ratio:1.05;width:100%}.buoc img.cat{object-position:0 0}.mon figure img{object-position:100% 0}#o-hinh figure img{object-position:42% 0}
 body{font-size:17px}.dau>div{height:64px;gap:16px}.dau svg{height:34px}.dau nav{font-size:15px;gap:16px}.dau nav a.an{display:none}
-.chuc dl>div{grid-template-columns:minmax(0,1fr)}.mon [role=tablist]{grid-template-columns:repeat(2,1fr)}.nut{font-size:17px;padding:17px 26px}td:first-child{width:46%}
+.mon [role=tablist]{grid-template-columns:repeat(2,1fr)}.nut{font-size:17px;padding:17px 26px}td:first-child{width:46%}
 }
-@media(max-width:359px){.dau svg{height:28px}.dau nav{font-size:13px;gap:10px}}
+@media(max-width:359px){.dau svg{height:26px}.dau nav{font-size:13px;gap:10px}.dau>div{gap:10px}.tieng a{min-width:36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
